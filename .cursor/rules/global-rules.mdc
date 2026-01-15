@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+
+<project-rules>
+- Use Bun as the package manager.
+- Makre sure test and build pass after changes.
+</project-rules>

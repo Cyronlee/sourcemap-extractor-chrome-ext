@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Source Extractor</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1 class="title">Source Extractor</h1>
+        <p class="subtitle">Current site resources</p>
+      </header>
+
+      <section class="section">
+        <div class="row">
+          <span class="label">Tab</span>
+          <span id="tab-url" class="value">Loading...</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="row">
+          <label class="checkbox">
+            <input id="include-sourcemaps" type="checkbox" checked />
+            Include sourcemaps
+          </label>
+        </div>
+        <div class="row">
+          <label class="checkbox">
+            <input id="include-binaries" type="checkbox" checked />
+            Include binary assets
+          </label>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="actions">
+          <button id="scan-btn" class="btn">Scan</button>
+          <button id="download-btn" class="btn primary" disabled>Download ZIP</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div id="status" class="status">Idle.</div>
+        <div id="progress" class="progress"></div>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

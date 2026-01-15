@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Source Extractor (Dev)",
+  "version": "0.1.0",
+  "description": "Extract source and assets from the current site and download as zip.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "storage",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
